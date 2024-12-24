@@ -1,4 +1,3 @@
-# 🩷 [WEEK 1] Introducing SwiftUI: Building Your First App ‐ 20241223
 ## 1. iOS 개발 방식의 진화와 SwiftUI의 등장
 ### 1.1 선언형 프로그래밍과 SwiftUI
 - 선언형 프로그래밍의 특징:
