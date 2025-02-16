@@ -9,8 +9,8 @@
 
 ## Content Hugging vs Compression Resistance
 - 둘은 목적 자체가 다르기 때문에 Content Hugging 대신 Compression을 사용할 수는 없다.
-- Content Hugging은 뷰가 자신의 intrinsic content size보다 작아지지 않도록 방지하는 역할을 한다.
-- Compression Resistance는 뷰가 intrinsic content size보다 불필요하게 커지지 않도록 하는 역할을 한다.
+- Content Hugging은 뷰가 intrinsic content size보다 불필요하게 커지지 않도록 하는 역할을 한다.
+- Compression Resistance는 뷰가 자신의 intrinsic content size보다 작아지지 않도록 방지하는 역할을 한다.
 
 ## Constraint add/remove -> active/inactive
 - 토글로 뷰의 크기 상태에 따라 유동적인 변경이 가능하다. 
